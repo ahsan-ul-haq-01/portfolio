@@ -2,18 +2,46 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ahsan ul Haq · Medical physics</title><meta name="description" content="Clinical training, research interests and computational medical physics projects of Ahsan ul Haq at Artemis Hospitals, Gurugram.">
 <style>
-:root{color-scheme:light;--ink:#232725;--muted:#535c58;--link:#195985;--rule:#dce0dc}
-*{box-sizing:border-box}body{margin:0;color:var(--ink);background:#fff;font:1.07rem/1.58 Georgia,'Times New Roman',serif}
-main,footer{width:min(46rem,calc(100% - 3rem));margin:auto}main{padding-top:clamp(2rem,5vw,4rem)}
-header{display:flex;flex-direction:column;align-items:flex-start;gap:1.1rem}header img{width:clamp(6rem,20vw,9.5rem);aspect-ratio:4/5;object-fit:cover;object-position:center 30%;border-radius:4px}
-h1,h2,h3,p{margin:0}h1{font-size:clamp(2.1rem,5vw,3.1rem);line-height:1.1;letter-spacing:-.04em}
-h2{font-size:1.65rem;line-height:1.25;margin:2rem 0 .85rem;padding-bottom:.35rem;border-bottom:1px solid var(--rule)}
-h3{font-size:1.09rem}.position{margin:.5rem 0}.contact,nav,time,footer{font: .94rem/1.6 system-ui,sans-serif}
-nav{display:flex;flex-wrap:wrap;gap:.85rem;margin-top:.4rem}a{color:var(--link);text-underline-offset:.16em}a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
-.bio{margin-top:1.7rem}.bio p+p,p.detail{margin-top:.55rem}ul{margin:0;padding:0;list-style:none}li{margin:.65rem 0}li p{margin-top:.2rem}
-.dated{display:grid;grid-template-columns:5.9rem 1fr;gap:.5rem;margin:.55rem 0}time,.dates{color:var(--muted);font-variant-numeric:tabular-nums}
-footer{margin-top:2rem;padding:1rem 0 2rem;border-top:1px solid var(--rule);color:var(--muted)}.skip{position:absolute;left:-9999px}.skip:focus{left:1rem;top:0;background:white}
-@media(max-width:520px){header img{width:7.5rem}.dated{grid-template-columns:4.8rem 1fr}.contact{overflow-wrap:anywhere}}
+@font-face { font-family: Modern; src: url("fonts/HNModernSerif-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: Modern; src: url("fonts/HNModernSerif-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: Modern; src: url("fonts/HNModernSerif-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+* { box-sizing: border-box; }
+body { margin: 0; background: white; color: #111; font: 19px/1.42 Modern, "Latin Modern Roman", serif; }
+main, footer { max-width: 660px; margin-inline: auto; padding-inline: 24px; }
+main { padding-top: 76px; }
+header, footer { text-align: center; }
+header img { display: block; width: 112px; height: 140px; margin: 0 auto 22px; object-fit: cover; object-position: 50% 16%; filter: grayscale(100%); }
+h1, h2, h3, p, ul { margin: 0; }
+h1 { font-size: 34px; font-weight: 400; line-height: 1.15; }
+.position { margin-top: 12px; font-style: italic; line-height: 1.4; }
+.contact { display: inline-block; margin-top: 12px; font-size: 17px; }
+nav { margin-top: 2px; font-size: 17px; }
+nav a + a::before { content: "·"; color: #555; display: inline-block; margin-inline: .4em; }
+a { color: #1a2f80; text-decoration: none; }
+a:hover { text-decoration: underline; }
+a:focus-visible { outline: 1px solid currentColor; outline-offset: 2px; }
+.bio { margin-top: 40px; text-align: justify; hyphens: auto; }
+.bio p + p { text-indent: 1.5em; }
+section { margin-top: 36px; font-size: 17.5px; line-height: 1.36; }
+h2 { font-size: 25px; margin-bottom: 10px; line-height: 1.42; }
+h3 { font-size: inherit; }
+.dated { display: grid; grid-template-columns: 4.4em minmax(0,1fr); margin-top: 7px; }
+ul { list-style: none; padding: 0; }
+li { margin-top: 7px; }
+footer { margin-top: 64px; padding-bottom: 48px; font-size: 15px; color: #555; }
+.skip { position: absolute; top: -5rem; left: 8px; background: white; }
+.skip:focus { top: 8px; }
+@media (max-width: 640px) {
+  body { font-size: 17.5px; }
+  main { padding-top: 44px; }
+  header img { width: 92px; height: 115px; margin-bottom: 18px; }
+  h1 { font-size: 29px; }
+  .position { font-size: 16px; }
+  nav { font-size: 15.5px; line-height: 1.7; }
+  .bio { text-align: left; hyphens: manual; }
+  .bio p + p { text-indent: 1.2em; }
+  section { font-size: 16.5px; }
+}
 </style></head><body><a class="skip" href="#research">Skip to research</a><main>
 <header><img src="img/profile.jpg" alt="Ahsan ul Haq"><div><h1>Ahsan ul Haq</h1><p class="position">Intern Medical Physicist<br>Artemis Hospitals, Gurugram, India</p>
 <a class="contact" href="mailto:ahsanulhaqreshi@gmail.com">ahsanulhaqreshi@gmail.com</a>
