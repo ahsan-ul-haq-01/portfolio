@@ -1,13 +1,38 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ahsan ul Haq · Medical physics</title><meta name="description" content="Ahsan ul Haq’s work in Python and computational medical physics, with links to individual project repositories.">
+<title>Ahsan ul Haq · Medical physics</title><meta name="description" content="Clinical training, research interests and computational medical physics projects of Ahsan ul Haq at Artemis Hospitals, Gurugram.">
 <style>
-:root{color-scheme:light;--ink:#192e36;--muted:#475d64;--link:#176055;--line:#ccd6d3}*{box-sizing:border-box}body{background:#fcfcf9;color:var(--ink);font:1.08rem/1.65 'Inter',system-ui,sans-serif;margin:0}main,footer{width:min(46rem,calc(100% - 2.5rem));margin:auto}main{padding-top:clamp(3rem,9vw,7rem)}h1,h2{font-family:'Baskervville',Georgia,serif;font-weight:400;line-height:1.12}h1{font-size:clamp(3rem,8vw,5.4rem);letter-spacing:-.055em;margin:0}h2{font-size:2.1rem;margin:0 0 1.2rem}p{margin:.7rem 0 1rem}.role{color:var(--muted)}a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:.22em}a:focus-visible{outline:3px solid #ab6c18;outline-offset:4px}section,footer{border-top:1px solid var(--line)}section{margin-top:3rem;padding:2rem 0}ul{list-style:none;padding:0;margin:0}li{margin:0 0 1.3rem}li a{font-weight:650}li p{margin:.15rem 0;color:var(--muted)}footer{padding:1.2rem 0;color:var(--muted);font-size:.95rem}
-</style></head><body><main>
-<header><h1>Ahsan ul Haq</h1><p class="role">MSc Physics · Computational medical physics</p><a href="https://github.com/ahsan-ul-haq-01">GitHub profile ↗</a>
-<p>I’m learning scientific programming through problems in medical physics. My interests include radiobiological modelling, adaptive radiotherapy and the use of AI in treatment planning.</p></header>
-<section aria-labelledby="projects"><h2 id="projects">Projects</h2><div id="results" aria-live="polite">Loading project repositories…</div><noscript><a href="https://github.com/ahsan-ul-haq-01?tab=repositories&amp;q=medphys-project-">Browse project repositories on GitHub</a></noscript></section>
-</main><footer>Ahsan ul Haq</footer>
+:root{color-scheme:light;--ink:#232725;--muted:#535c58;--link:#195985;--rule:#dce0dc}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:#fff;font:1.07rem/1.58 Georgia,'Times New Roman',serif}
+main,footer{width:min(46rem,calc(100% - 3rem));margin:auto}main{padding-top:clamp(2rem,5vw,4rem)}
+header{display:flex;gap:clamp(1.25rem,4vw,2.2rem);align-items:center}header img{width:clamp(6rem,20vw,9.5rem);aspect-ratio:4/5;object-fit:cover;object-position:center 30%;border-radius:4px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(2.1rem,5vw,3.1rem);line-height:1.1;letter-spacing:-.04em}
+h2{font-size:1.65rem;line-height:1.25;margin:2rem 0 .85rem;padding-bottom:.35rem;border-bottom:1px solid var(--rule)}
+h3{font-size:1.09rem}.position{margin:.5rem 0}.contact,nav,time,footer{font: .94rem/1.6 system-ui,sans-serif}
+nav{display:flex;flex-wrap:wrap;gap:.85rem;margin-top:.4rem}a{color:var(--link);text-underline-offset:.16em}a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
+.bio{margin-top:1.7rem}.bio p+p,p.detail{margin-top:.55rem}ul{margin:0;padding:0;list-style:none}li{margin:.65rem 0}li p{margin-top:.2rem}
+.dated{display:grid;grid-template-columns:5.9rem 1fr;gap:.5rem;margin:.55rem 0}time,.dates{color:var(--muted);font-variant-numeric:tabular-nums}
+footer{margin-top:2rem;padding:1rem 0 2rem;border-top:1px solid var(--rule);color:var(--muted)}.skip{position:absolute;left:-9999px}.skip:focus{left:1rem;top:0;background:white}
+@media(max-width:520px){header{align-items:flex-start;flex-direction:column}header img{width:6rem}.dated{grid-template-columns:4.8rem 1fr}.contact{overflow-wrap:anywhere}}
+</style></head><body><a class="skip" href="#research">Skip to research</a><main>
+<header><img src="img/profile.jpg" alt="Ahsan ul Haq"><div><h1>Ahsan ul Haq</h1><p class="position">Intern Medical Physicist<br>Artemis Hospitals, Gurugram, India</p>
+<a class="contact" href="mailto:ahsanulhaqreshi@gmail.com">ahsanulhaqreshi@gmail.com</a>
+<nav aria-label="Professional links"><a href="files/MY%20CV_0.1.pdf">CV (PDF)</a><a href="https://github.com/ahsan-ul-haq-01">GitHub</a><a href="https://www.linkedin.com/in/ahsan-ul-haq01/">LinkedIn</a></nav></div></header>
+<div class="bio"><p>At Artemis Hospitals, I train in radiotherapy treatment planning and patient-specific quality assurance. My work includes checking IMRT and VMAT plans with the Octavius 1500 and verifying stereotactic treatments with a PinPoint ion chamber in a Stereophan phantom.</p>
+<p>I’m interested in how radiobiological modelling, medical image analysis and adaptive radiotherapy can inform treatment planning. I’m developing my scientific Python skills through projects in these areas.</p></div>
+<section id="research"><h2>Selected research</h2><div class="dated"><time>2024</time><div><h3>Enhancing Cancer Care Through Radiation Beam Profiling and Quality Assurance</h3><p>For my master’s project, I measured how radiation dose varied with depth and across the beam, including percentage depth dose, flatness and symmetry. Prof. Mohib ul Haq and Dr. Waheed Ahmad Dar jointly supervised the work.</p></div></div></section>
+<section><h2>Computational projects</h2><ul><li><a href="https://github.com/ahsan-ul-haq-01/Medical_Physics">Medical physics scripts</a> · Python scripts for picket fence and star shot analysis.</li></ul><div id="results" aria-live="polite"></div></section>
+<section><h2>Education and training</h2>
+<div class="dated"><span class="dates">2026–27</span><p>Medical physics internship, Artemis Hospitals, Gurugram</p></div>
+<div class="dated"><span class="dates">2024–25</span><p>Post MSc Diploma in Radiological Physics, Osmania University</p></div>
+<div class="dated"><span class="dates">2022–24</span><p>MS in Physics, University of Kashmir</p></div>
+<div class="dated"><span class="dates">2018–21</span><p>BS in Physics, Indira Gandhi National Open University</p></div></section>
+<section><h2>Selected honours</h2>
+<div class="dated"><time>2026</time><p>AAPM Early Career Researcher Access Award</p></div>
+<div class="dated"><time>2026</time><p>Ranked first in the Post MSc Diploma in Radiological Physics cohort, Osmania University</p></div>
+<div class="dated"><time>2024</time><p>Gold medal in MSc Physics, University of Kashmir</p></div>
+<div class="dated"><time>2023</time><p>Selected for the IASc–INSA–NASI Focus Area Science Technology Summer Fellowship</p></div></section>
+</main><footer>Ahsan ul Haq · <a href="files/MY%20CV_0.1.pdf">Curriculum vitae</a></footer>
 <script>
 const owner = 'ahsan-ul-haq-01';
 const prefix = 'medphys-project-';
@@ -25,7 +50,7 @@ async function loadProjects() {
       if (repos.length < 100) break;
     }
     if (!projects.length) {
-      results.textContent = 'My first project repository will appear here when it opens.';
+      results.replaceChildren();
       return;
     }
     const list = document.createElement('ul');
